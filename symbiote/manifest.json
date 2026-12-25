@@ -1,0 +1,43 @@
+{
+  "manifestVersion": 1,
+  "name": "Claude Bridge",
+  "summary": "Connects TaleSpire to the local taleMCP server.",
+  "entryPoint": "/index.html",
+  "version": "0.1.0",
+  "api": {
+    "version": "0.1",
+    "initTimeout": 10,
+    "interop": {
+      "id": "50ee3582-a509-4940-960b-b13e31bd1bff"
+    },
+    "subscriptions": {
+      "symbiote": {
+        "onStateChangeEvent": "onTsState"
+      },
+      "chat": {
+        "onChatMessage": "onTsEvent"
+      },
+      "dice": {
+        "onRollResults": "onTsEvent"
+      },
+      "slabs": {
+        "onSlabCopied": "onTsEvent"
+      },
+      "initiative": {
+        "onInitiativeEvent": "onTsEvent"
+      }
+    }
+  },
+  "controls": {
+    "reload": true
+  },
+  "environment": {
+    "webViewBackgroundColor": "#1c1b22",
+    "capabilities": [
+      "runInBackground"
+    ],
+    "extras": [
+      "colorStyles"
+    ]
+  }
+}

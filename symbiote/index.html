@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Claude Bridge</title>
+<style>
+body { margin: 0; padding: 12px; font: 14px sans-serif; background: var(--ts-background-primary, #1c1b22); color: var(--ts-color-primary, #eee); }
+#status { padding: 8px; border-left: 4px solid #c44; background: var(--ts-background-secondary, #2a2933); }
+#status.ok { border-color: #4a4; }
+#log { list-style: none; padding: 0; font-size: 12px; overflow-wrap: anywhere; }
+#log li { padding: 4px 0; border-bottom: 1px solid var(--ts-background-tertiary, #444); }
+</style>
+<script src="config.js"></script>
+<script src="bridge.js"></script>
+</head>
+<body>
+<h3>Claude Bridge</h3>
+<div id="status">Starting…</div>
+<ul id="log"></ul>
+</body>
+</html>
